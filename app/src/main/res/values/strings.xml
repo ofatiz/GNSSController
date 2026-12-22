@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">GNSS Controller</string>
+
+    <!-- About: edit these values to update the About card and sheet. -->
+    <string name="about_author" translatable="false">Omer Faruk Atiz</string>
+    <string name="about_affiliation" translatable="false">Necmettin Erbakan University, Geomatics Engineering</string>
+    <string name="about_email" translatable="false">oatiz@erbakan.edu.tr</string>
+    <string name="about_github_url" translatable="false">https://github.com/ofatiz/GNSSController</string>
+    <string name="about_license" translatable="false">MIT</string>
+    <string name="about_citation" translatable="false">Atiz, O. F. (2026). GNSS Controller (Version %1$s) [Software]. https://github.com/ofatiz/GNSSController</string>
+</resources>

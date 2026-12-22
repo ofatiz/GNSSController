@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Button styles resolved from the theme by UiKit. -->
+    <attr name="gcTonalButtonStyle" format="reference" />
+    <attr name="gcDangerButtonStyle" format="reference" />
+    <attr name="gcIconButtonStyle" format="reference" />
+</resources>

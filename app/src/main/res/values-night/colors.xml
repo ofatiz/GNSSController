@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gc_bg">#0E1420</color>
+    <color name="gc_surface">#172031</color>
+    <color name="gc_surface_variant">#1E2A3E</color>
+    <color name="gc_outline">#2A3850</color>
+    <color name="gc_outline_strong">#3A4A66</color>
+    <color name="gc_primary">#9CC0FF</color>
+    <color name="gc_on_primary">#00285E</color>
+    <color name="gc_primary_container">#1C3A6E</color>
+    <color name="gc_on_primary_container">#D6E4FF</color>
+    <color name="gc_switch_locked">#3F5B8C</color>
+    <color name="gc_text">#E6ECF5</color>
+    <color name="gc_text_muted">#9AA8BD</color>
+    <color name="gc_ok_bg">#12392A</color>
+    <color name="gc_ok_fg">#9BE3B8</color>
+    <color name="gc_warn_bg">#3D2E0A</color>
+    <color name="gc_warn_fg">#FFD58A</color>
+    <color name="gc_warn_card_bg">#2B2310</color>
+    <color name="gc_warn_card_stroke">#5A4517</color>
+    <color name="gc_warn_button_bg">#4A3A12</color>
+    <color name="gc_dot">#F0B44C</color>
+    <color name="gc_danger">#FFB4AB</color>
+    <color name="gc_danger_outline">#6E2A25</color>
+    <color name="gc_blocked_bg">#4A1D1A</color>
+    <color name="gc_blocked_fg">#FFB4AB</color>
+    <color name="gc_cell_bg">#1C2B45</color>
+    <color name="gc_cell_fg">#BFD3FF</color>
+    <color name="gc_pending">#F0B44C</color>
+    <color name="gc_code_bg">#0A0F18</color>
+    <color name="gc_code_fg">#BFE9FF</color>
+</resources>

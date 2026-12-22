@@ -1,0 +1,40 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. Colors come from @color/gc_*; values-night overrides them. -->
+    <style name="Base.Theme.GnssController" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/gc_primary</item>
+        <item name="colorOnPrimary">@color/gc_on_primary</item>
+        <item name="colorPrimaryContainer">@color/gc_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/gc_on_primary_container</item>
+        <item name="colorSecondaryContainer">@color/gc_primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/gc_on_primary_container</item>
+        <item name="colorSurface">@color/gc_surface</item>
+        <item name="colorOnSurface">@color/gc_text</item>
+        <item name="colorOnSurfaceVariant">@color/gc_text_muted</item>
+        <item name="colorOutline">@color/gc_outline_strong</item>
+        <!-- Unchecked switch track and other high surfaces: app blue-gray instead of Material's default lilac. -->
+        <item name="colorSurfaceContainerHighest">@color/gc_outline</item>
+        <item name="colorSurfaceVariant">@color/gc_surface_variant</item>
+        <item name="colorError">@color/gc_danger</item>
+        <item name="android:colorBackground">@color/gc_bg</item>
+        <item name="android:windowBackground">@color/gc_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="gcTonalButtonStyle">@style/Widget.GnssController.Button.Tonal</item>
+        <item name="gcDangerButtonStyle">@style/Widget.GnssController.Button.Danger</item>
+        <item name="gcIconButtonStyle">@style/Widget.GnssController.IconButton</item>
+    </style>
+
+    <style name="Theme.GnssController" parent="Base.Theme.GnssController" />
+
+    <style name="Widget.GnssController.Button.Tonal" parent="Widget.Material3.Button.TonalButton" />
+
+    <style name="Widget.GnssController.Button.Danger" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textColor">@color/gc_danger_button_content</item>
+        <item name="iconTint">@color/gc_danger_button_content</item>
+        <item name="strokeColor">@color/gc_danger_button_stroke</item>
+    </style>
+
+    <style name="Widget.GnssController.IconButton" parent="Widget.Material3.Button.IconButton">
+        <item name="iconTint">@color/gc_text</item>
+    </style>
+</resources>
